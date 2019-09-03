@@ -1,6 +1,4 @@
-1.  [RFC Information](index.html)
-
-<span id="title-text"> RFC Information : RFC-2 RESTful Best Practices </span>
+<span id="title-text"> RESTful Best Practices </span>
 =============================================================================
 
 Abstract
@@ -112,29 +110,28 @@ enforced?**
 Contents
 ========
 
-### [1 Terminology](1-Terminology_259981486.html)
+### [1 Terminology](1-Terminology)
 
-### [2 API Versioning](2-API-Versioning_260112520.html)
+### [2 API Versioning](2-API-Versioning)
 
-### [3 JSON Conventions](3-JSON-Conventions_260047013.html)
+### [3 JSON Conventions](3-JSON-Conventions)
 
-### [4 Resource Names and Locations](4-Resource-Names-and-Locations_259850345.html)
+### [4 Resource Names and Locations](4-Resource-Names-and-Locations)
 
-### [5 Resource Relationships](5-Resource-Relationships_259817573.html)
+### [5 Resource Relationships](5-Resource-Relationships)
 
-### [6 Resource Operations](6-Resource-Operations_260112524.html)
+### [6 Resource Operations](6-Resource-Operations)
 
-### [7 Asynchronous Requests](7-Asynchronous-Requests_260374689.html)
+### [7 Asynchronous Requests](7-Asynchronous-Requests)
 
-### [8 Error Responses](8-Error-Responses_260047024.html)
+### [8 Error Responses](8-Error-Responses)
 
-### [9 Response Status Codes](9-Response-Status-Codes_260112534.html)
+### [9 Response Status Codes](9-Response-Status-Codes)
 
-### [10 Headers](10-Headers_259981498.html)
+### [10 Headers](10-Headers)
 
-### [RFC-2 Changelog](RFC-2-Changelog_296812649.html)
+### [11 Examples](11-Examples)
 
-### [Archive](https://cimpress-support.atlassian.net/wiki/spaces/RFC/pages/259981507/Archive)
 
 References
 ==========

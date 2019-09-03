@@ -1,8 +1,6 @@
-1.  [RFC Information](index.html)
-2.  [RFC-2 RESTful Best
-    Practices](RFC-2-RESTful-Best-Practices_260014233.html)
+[RESTful Best Practices](Home)
 
-<span id="title-text"> RFC Information : 4 Resource Names and Locations </span>
+<span id="title-text"> 4 Resource Names and Locations </span>
 ===============================================================================
 
 Created by <span class="author"> Andres March</span>, last modified on
@@ -20,8 +18,8 @@ class="aui-icon aui-icon-small aui-iconfont-info confluence-information-macro-ic
 
 Versioning in the URL is easy for consumers and makes new versions easy
 to discover, access, and document. [More detail about versioning
-APIs](2-API-Versioning_260112520.html) is available in the [API
-Versioning section of this RFC](2-API-Versioning_260112520.html).
+APIs](2-API-Versioning) is available in the [API
+Versioning section of this RFC](2-API-Versioning).
 
 API resources **MUST** be camelCase.
 
