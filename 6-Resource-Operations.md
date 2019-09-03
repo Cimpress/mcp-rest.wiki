@@ -1,34 +1,39 @@
 [RESTful Best Practices](Home)
 
-<span id="title-text"> RFC Information : 6 Resource Operations </span>
+<span id="title-text"> 6 Resource Operations </span>
 ======================================================================
 
 Created by <span class="author"> Andres March</span>, last modified on
 Mar 11, 2019
 
--   [6.1 Resource Creation
-    (POST)](#id-6ResourceOperations-6.1ResourceCreation(POST))
-    -   [6.1.1 POST Requests](#id-6ResourceOperations-6.1.1POSTRequests)
-    -   [6.1.2 POST
-        Responses](#id-6ResourceOperations-6.1.2POSTResponses)
--   [6.2 Resource Updates (PUT, PATCH, Custom
-    method)](#id-6ResourceOperations-6.2ResourceUpdates(PUT,PATCH,Custommethod))
-    -   [6.2.1 Optimistic
-        Concurrency](#id-6ResourceOperations-6.2.1OptimisticConcurrency)
-    -   [6.2.2 Partial Resource Updates
-        (PATCH)](#id-6ResourceOperations-6.2.2PartialResourceUpdates(PATCH))
-    -   [6.2.3 Complete Resource Updates
-        (PUT)](#id-6ResourceOperations-6.2.3CompleteResourceUpdates(PUT))
-    -   [6.2.4 Complex Resource Updates (Custom
-        methods)](#id-6ResourceOperations-6.2.4ComplexResourceUpdates(Custommethods))
--   [6.3 Resource Deletes
-    (DELETE)](#id-6ResourceOperations-6.3ResourceDeletes(DELETE))
--   [6.4 Resource Retrieval (GET,
-    OPTIONS)](#id-6ResourceOperations-6.4ResourceRetrieval(GET,OPTIONS))
--   [6.5 Collection Resource Retrieval (GET,
-    OPTIONS)](#id-6ResourceOperations-6.5CollectionResourceRetrieval(GET,OPTIONS))
-    -   [6.5.1 Pagination](#id-6ResourceOperations-6.5.1Pagination)
-    -   [6.5.2 Sorting](#id-6ResourceOperations-6.5.2Sorting)
+- [6.1 Resource Creation (POST)](#61-resource-creation--post-)
+  * [6.1.1 POST Requests](#611-post-requests)
+      - [Examples](#examples)
+  * [6.1.2 POST Responses](#612-post-responses)
+      - [Response Status Codes](#response-status-codes)
+      - [POST Example](#post-example)
+      - [Subsequent POST with the same Key](#subsequent-post-with-the-same-key)
+- [6.2 Resource Updates (PUT, PATCH, Custom method)](#62-resource-updates--put--patch--custom-method-)
+  * [6.2.1 Optimistic Concurrency](#621-optimistic-concurrency)
+  * [6.2.2 Partial Resource Updates (PATCH)](#622-partial-resource-updates--patch-)
+      - [Examples](#examples-1)
+  * [6.2.3 Complete Resource Updates (PUT)](#623-complete-resource-updates--put-)
+      - [Example:](#example-)
+  * [6.2.4 Complex Resource Updates (Custom methods)](#624-complex-resource-updates--custom-methods-)
+      - [Examples](#examples-2)
+      - [Response status codes](#response-status-codes)
+- [6.3 Resource Deletes (DELETE)](#63-resource-deletes--delete-)
+      - [Response status codes](#response-status-codes-1)
+- [6.4 Resource Retrieval (GET, OPTIONS)](#64-resource-retrieval--get--options-)
+      - [Response status codes](#response-status-codes-2)
+- [6.5 Collection Resource Retrieval (GET, OPTIONS)](#65-collection-resource-retrieval--get--options-)
+      - [Examples](#examples-3)
+      - [Response status codes](#response-status-codes-3)
+  * [6.5.1 Pagination](#651-pagination)
+      - [Examples](#examples-4)
+  * [6.5.2 Sorting](#652-sorting)
+      - [Examples](#examples-5)
+
 
 6.1 Resource Creation (POST)
 ============================
@@ -814,29 +819,3 @@ it supports sorting by multiple fields (such as
 `sort=category&sort=merchant`)
 
   
-
-  
-
--   [6.1 Resource Creation
-    (POST)](#id-6ResourceOperations-6.1ResourceCreation(POST))
-    -   [6.1.1 POST Requests](#id-6ResourceOperations-6.1.1POSTRequests)
-    -   [6.1.2 POST
-        Responses](#id-6ResourceOperations-6.1.2POSTResponses)
--   [6.2 Resource Updates (PUT, PATCH, Custom
-    method)](#id-6ResourceOperations-6.2ResourceUpdates(PUT,PATCH,Custommethod))
-    -   [6.2.1 Optimistic
-        Concurrency](#id-6ResourceOperations-6.2.1OptimisticConcurrency)
-    -   [6.2.2 Partial Resource Updates
-        (PATCH)](#id-6ResourceOperations-6.2.2PartialResourceUpdates(PATCH))
-    -   [6.2.3 Complete Resource Updates
-        (PUT)](#id-6ResourceOperations-6.2.3CompleteResourceUpdates(PUT))
-    -   [6.2.4 Complex Resource Updates (Custom
-        methods)](#id-6ResourceOperations-6.2.4ComplexResourceUpdates(Custommethods))
--   [6.3 Resource Deletes
-    (DELETE)](#id-6ResourceOperations-6.3ResourceDeletes(DELETE))
--   [6.4 Resource Retrieval (GET,
-    OPTIONS)](#id-6ResourceOperations-6.4ResourceRetrieval(GET,OPTIONS))
--   [6.5 Collection Resource Retrieval (GET,
-    OPTIONS)](#id-6ResourceOperations-6.5CollectionResourceRetrieval(GET,OPTIONS))
-    -   [6.5.1 Pagination](#id-6ResourceOperations-6.5.1Pagination)
-    -   [6.5.2 Sorting](#id-6ResourceOperations-6.5.2Sorting)
