@@ -1,11 +1,4 @@
-[RESTful Best
-    Practices](Home)
-
-<span id="title-text"> 1 Terminology </span>
-==============================================================
-
-Created by <span class="author"> Andres March</span>, last modified by
-<span class="editor"> Brandon McGlynn</span> on Oct 12, 2018
+[RESTful Best Practices](Home)
 
 Although it may be possible that no two developers have ever had exact
 agreement on what

@@ -1,11 +1,5 @@
 [RESTful Best Practices](Home)
 
-<span id="title-text"> 3 JSON Conventions </span>
-===================================================================
-
-Created by <span class="author"> Andres March</span>, last modified on
-Mar 11, 2019
-
 3.1 Casing
 ==========
 

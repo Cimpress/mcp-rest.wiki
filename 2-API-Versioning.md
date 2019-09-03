@@ -1,11 +1,5 @@
 [RESTful Best Practices](Home)
 
-<span id="title-text"> 2 API Versioning </span>
-=================================================================
-
-Created by <span class="author"> Andres March</span>, last modified on
-Mar 11, 2019
-
 <span id="id-2APIVersioning-apiversioning" class="confluence-anchor-link"></span>
 =================================================================================
 

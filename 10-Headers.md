@@ -1,11 +1,5 @@
 [RESTful Best Practices](Home)
 
-<span id="title-text"> 10 Headers </span>
-===========================================================
-
-Created by <span class="author"> Andres March</span>, last modified on
-Nov 29, 2018
-
 Headers make up a fundamental part of the RESTful communication with
 services.  As such headers are required in all responses.  F<span
 style="color: rgb(9,30,66);">or headers defined in the

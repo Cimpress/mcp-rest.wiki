@@ -1,11 +1,5 @@
 [RESTful Best Practices](Home)
 
-<span id="title-text"> 7 Asynchronous Requests </span>
-========================================================================
-
-Created by <span class="author"> Andres March</span>, last modified on
-Jan 17, 2019
-
 7.1 Introduction
 ----------------
 

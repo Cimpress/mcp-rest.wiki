@@ -1,12 +1,5 @@
 [RESTful Best Practices](Home)
 
-<span id="title-text"> 6 Resource Operations </span>
-======================================================================
-
-Created by <span class="author"> Andres March</span>, last modified on
-Mar 11, 2019
-
-- [ 6 Resource Operations ](#6-resource-operations)
 - [6.1 Resource Creation (POST)](#61-resource-creation-post)
   - [6.1.1 POST Requests](#611-post-requests)
       - [Examples](#examples)

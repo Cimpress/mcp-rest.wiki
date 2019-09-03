@@ -1,11 +1,5 @@
 [RESTful Best Practices](Home)
 
-<span id="title-text"> Examples </span>
-===============================================================
-
-Created by <span class="author"> Brandon McGlynn</span>, last modified
-by <span class="editor"> Andres March</span> on Nov 19, 2018
-
 <span
 class="aui-icon aui-icon-small aui-iconfont-warning confluence-information-macro-icon"></span>
 

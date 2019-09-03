@@ -1,11 +1,5 @@
 [RESTful Best Practices](Home)
 
-<span id="title-text"> 4 Resource Names and Locations </span>
-===============================================================================
-
-Created by <span class="author"> Andres March</span>, last modified on
-Jan 14, 2019
-
 4.1 Routes
 ==========
 

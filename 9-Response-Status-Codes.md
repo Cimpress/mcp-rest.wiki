@@ -1,11 +1,5 @@
 [RESTful Best Practices](Home)
 
-<span id="title-text"> 9 Response Status Codes </span>
-========================================================================
-
-Created by <span class="author"> Andres March</span>, last modified on
-Oct 03, 2018
-
 Response status codes
 =====================
 

@@ -1,11 +1,5 @@
 [RESTful Best Practices](Home)
 
-<span id="title-text"> 5 Resource Relationships </span>
-=========================================================================
-
-Created by <span class="author"> Andres March</span>, last modified on
-Nov 29, 2018
-
 Related resources **SHOULD **be specified by links according to the
 <a href="https://tools.ietf.org/html/draft-kelly-json-hal-08" class="external-link">HAL specification</a>.
 

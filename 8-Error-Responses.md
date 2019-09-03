@@ -1,11 +1,5 @@
 [RESTful Best Practices](Home)
 
-<span id="title-text"> 8 Error Responses </span>
-==================================================================
-
-Created by <span class="author"> Andres March</span>, last modified on
-Mar 11, 2019
-
 8.1 Error payloads 
 ===================
 
