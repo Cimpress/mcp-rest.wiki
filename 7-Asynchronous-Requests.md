@@ -123,7 +123,7 @@ Properties of the response from the initial POST are:
         **MUST **contain contents of the *job output*.
 -   The Location header **MUST** be a fully qualified URL to the *job
     output* when the status code is 201, 202.
--   Standard <a href="https://cimpress-support.atlassian.net/wiki/spaces/RFC/pages/260112534/9+Response+Status+Codes" class="external-link" title="Follow link">response status codes</a> **MUST** be
+-   Standard [response status codes](9-Response-Status-Codes) **MUST** be
     used for any case not listed here.
 
 The response when performing a GET request on the *job output*:
@@ -135,7 +135,7 @@ The response when performing a GET request on the *job output*:
 -   **MUST** use the appropriate 4XX/5XX level status code and the
     Problem Details response when the operation terminally failed and
     no *job output* can be created.  
--   Standard <a href="https://cimpress-support.atlassian.net/wiki/spaces/RFC/pages/260112534/9+Response+Status+Codes" class="external-link" title="Follow link">response status codes</a> **MUST** be
+-   Standard [response status codes](9-Response-Status-Codes) **MUST** be
     used for any case not listed here.
 
 See

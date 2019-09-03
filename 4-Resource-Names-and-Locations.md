@@ -174,7 +174,7 @@ an action on a resource -
 <td>POST /v1/foo/calculate</td>
 <td><p>POST /v1/foos:calculate</p>
 <p>POST /v1/foos/7:calculate</p></td>
-<td>Prefer using a <a href="https://cimpress-support.atlassian.net/wiki/spaces/RFC/pages/260112524/6+Resource+Operations#id-6ResourceOperations-ResourceUpdates(Custommethods)">custom method</a> for action-based URLs instead of trying to shove verbs into resource names.</td>
+<td>Prefer using a [custom method](6-Resource-Operations) for action-based URLs instead of trying to shove verbs into resource names.</td>
 </tr>
 </tbody>
 </table>

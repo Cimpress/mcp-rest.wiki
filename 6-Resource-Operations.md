@@ -6,32 +6,33 @@
 Created by <span class="author"> Andres March</span>, last modified on
 Mar 11, 2019
 
-- [6.1 Resource Creation (POST)](#61-resource-creation--post-)
-  * [6.1.1 POST Requests](#611-post-requests)
+- [ 6 Resource Operations ](#6-resource-operations)
+- [6.1 Resource Creation (POST)](#61-resource-creation-post)
+  - [6.1.1 POST Requests](#611-post-requests)
       - [Examples](#examples)
-  * [6.1.2 POST Responses](#612-post-responses)
+  - [6.1.2 POST Responses](#612-post-responses)
       - [Response Status Codes](#response-status-codes)
       - [POST Example](#post-example)
       - [Subsequent POST with the same Key](#subsequent-post-with-the-same-key)
-- [6.2 Resource Updates (PUT, PATCH, Custom method)](#62-resource-updates--put--patch--custom-method-)
-  * [6.2.1 Optimistic Concurrency](#621-optimistic-concurrency)
-  * [6.2.2 Partial Resource Updates (PATCH)](#622-partial-resource-updates--patch-)
+- [6.2 Resource Updates (PUT, PATCH, Custom method)](#62-resource-updates-put-patch-custom-method)
+  - [6.2.1 Optimistic Concurrency](#621-optimistic-concurrency)
+  - [6.2.2 Partial Resource Updates (PATCH)](#622-partial-resource-updates-patch)
       - [Examples](#examples-1)
-  * [6.2.3 Complete Resource Updates (PUT)](#623-complete-resource-updates--put-)
-      - [Example:](#example-)
-  * [6.2.4 Complex Resource Updates (Custom methods)](#624-complex-resource-updates--custom-methods-)
+  - [6.2.3 Complete Resource Updates (PUT)](#623-complete-resource-updates-put)
+      - [Example:](#example)
+  - [6.2.4 Complex Resource Updates (Custom methods)](#624-complex-resource-updates-custom-methods)
       - [Examples](#examples-2)
       - [Response status codes](#response-status-codes)
-- [6.3 Resource Deletes (DELETE)](#63-resource-deletes--delete-)
+- [6.3 Resource Deletes (DELETE)](#63-resource-deletes-delete)
       - [Response status codes](#response-status-codes-1)
-- [6.4 Resource Retrieval (GET, OPTIONS)](#64-resource-retrieval--get--options-)
+- [6.4 Resource Retrieval (GET, OPTIONS)](#64-resource-retrieval-get-options)
       - [Response status codes](#response-status-codes-2)
-- [6.5 Collection Resource Retrieval (GET, OPTIONS)](#65-collection-resource-retrieval--get--options-)
+- [6.5 Collection Resource Retrieval (GET, OPTIONS)](#65-collection-resource-retrieval-get-options)
       - [Examples](#examples-3)
       - [Response status codes](#response-status-codes-3)
-  * [6.5.1 Pagination](#651-pagination)
+  - [6.5.1 Pagination](#651-pagination)
       - [Examples](#examples-4)
-  * [6.5.2 Sorting](#652-sorting)
+  - [6.5.2 Sorting](#652-sorting)
       - [Examples](#examples-5)
 
 
@@ -163,7 +164,7 @@ APIs creating resources **MUST** return HTTP status codes that are
 for the response.
 
 APIs creating resources **MUST** return a standardized [exception
-payload](8-Error-Responses_260047024.html) when returning a 4XX-series
+payload](8-Error-Responses) when returning a 4XX-series
 or 5XX-series response.
 
 The most common status codes for this operation are below:
@@ -448,7 +449,7 @@ APIs updating resources **MUST** return HTTP status codes that are
 for the response.
 
 APIs updating resources **MUST** return a standardized [exception
-payload](8-Error-Responses_260047024.html) when returning a 4XX-series
+payload](8-Error-Responses) when returning a 4XX-series
 or 5XX-series response.
 
 The most common status codes for this operation are below:
@@ -509,7 +510,7 @@ APIs deleting resources **MUST** return HTTP status codes that are
 for the response.
 
 APIs deleting resources **MUST** return a standardized [exception
-payload](8-Error-Responses_260047024.html) when returning a 4XX-series
+payload](8-Error-Responses) when returning a 4XX-series
 or 5XX-series response.
 
 The most common status codes for this operation are below:
@@ -580,7 +581,7 @@ APIs retrieving resources **MUST** return HTTP status codes that are
 for the response.
 
 APIs retrieving resources **MUST** return a standardized [exception
-payload](8-Error-Responses_260047024.html) when returning a 4XX-series
+payload](8-Error-Responses) when returning a 4XX-series
 or 5XX-series response.
 
 The most common status codes for this operation are below:
@@ -685,7 +686,7 @@ APIs retrieving resources **MUST** return HTTP status codes that are
 for the response.
 
 APIs retrieving resources **MUST** return a standardized [exception
-payload](8-Error-Responses_260047024.html) when returning a 4XX-series
+payload](8-Error-Responses) when returning a 4XX-series
 or 5XX-series response.
 
 The most common status codes for this operation are below:

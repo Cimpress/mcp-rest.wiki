@@ -13,7 +13,7 @@ Response status codes
 class="aui-icon aui-icon-small aui-iconfont-warning confluence-information-macro-icon"></span>
 
 This section is a reference for all codes - each [resource
-operation](6-Resource-Operations_260112524.html) has information about
+operation](6-Resource-Operations) has information about
 appropriate response codes. This section also lists generically useful
 codes (404, 429, 500...).
 
@@ -24,8 +24,7 @@ APIs **MUST** return HTTP status codes that are
 for the response.
 
 APIs **MUST** return a
-standardized [e](#id-9ResponseStatusCodes-e)[xception
-payload](#id-9ResponseStatusCodes-exceptionpayloa) when returning a
+standardized [exception payload](8-Error-Responses) when returning a
 4XX-series or 5XX-series response.
 
 APIs **SHOULD** return one of the following response codes:
